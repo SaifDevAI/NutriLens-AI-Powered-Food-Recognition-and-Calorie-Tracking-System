@@ -1,0 +1,29 @@
+.metrics { padding: 40px 0; max-width: 1160px; }
+.metrics h1 { font-size: min(6vw, 62px); margin: 16px 0 28px; }
+.metrics h2 { font: bold 21px Arial, sans-serif; letter-spacing: -.6px; margin: 0; }
+.metrics p { font-size: 15px; margin: 10px 0 20px; }
+.metricHead, .scoreBanner, .mistakes div { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.metricHead { margin: 14px 0; }
+.metricHead label { font-size: 14px; }
+.metricHead select { padding: 12px; border-radius: 12px; color: #113f30; background: white; border: 1px solid #abc2b4; margin-left: 12px; font: inherit; }
+.scoreBanner { background: #113f30; color: white; border-radius: 24px; padding: 32px; line-height: 1.65; margin-bottom: 24px; }
+.scoreBanner h2 { color: #bcf473; font: 42px Georgia, serif; letter-spacing: -1px; margin: 6px 0; }
+.chartPair, .confusion { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.chartBox { padding: 24px; min-width: 0; background: white; border: 1px solid #dce5d9; border-radius: 22px; margin-bottom: 20px; }
+.confusion { align-items: center; gap: 6%; }
+.matrix { display: grid; aspect-ratio: 1; grid-template-rows: repeat(101,1fr); }
+.matrix button { min-height: 0; padding: 0; display: grid; grid-template-columns: repeat(101,1fr); }
+.matrix button:hover, .matrix button[aria-pressed=true] { outline: 1px solid #387c45; z-index: 1; }
+.mistakes { max-height: 350px; overflow: auto; margin-top: 16px; }
+.mistakes div { padding: 12px 8px; border-top: 1px solid #e2e9df; }
+.audit { padding: 16px 0; }
+@media(max-width:850px) {
+  .chartPair, .confusion { grid-template-columns: 100%; gap: 0; }
+  .confusion { gap: 24px; }
+  .metricHead, .scoreBanner { flex-direction: column; align-items: flex-start; }
+  .metrics h1 { font-size: 38px; margin: 6px 0; }
+  .chartBox { padding: 16px 12px; }
+  .scoreBanner { padding: 20px; }
+  .scoreBanner h2 { font-size: 32px; }
+  .metricHead select { max-width: 184px; }
+}

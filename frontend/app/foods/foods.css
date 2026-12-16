@@ -1,0 +1,19 @@
+.catalogue { padding: 54px 0; }
+.catalogueIntro { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.catalogue h1 { font: 54px Georgia, serif; letter-spacing: -2px; margin: 0; }
+.portionExample { background: #113f30; color: white; border-radius: 20px; overflow: hidden; display: flex; align-items: center; gap: 18px; padding-right: 24px; }
+.portionExample .photo { width: 138px; height: 138px; background-size: 200% 200%; }
+.portionExample small { color: #bcf473; }
+.portionExample h3 { margin: 6px 0; font-size: 23px; }
+.foodRows { margin: 32px 0; }
+.foodRows input { width: 100%; background: white; border: 1px solid #95aa95; padding: 16px; border-radius: 14px; font: inherit; margin-bottom: 16px; }
+.foodColumns, .foodRows a { display: grid; grid-template-columns: 44% 24% 32%; align-items: center; padding: 16px; border-bottom: 1px solid #d6e2d2; }
+.foodColumns { background: #e4f2d6; border-radius: 12px 12px 0 0; }
+.foodRows a:hover, .foodRows a:focus { background: white; }
+@media (max-width: 840px) {
+  .catalogueIntro { flex-direction: column; align-items: stretch; }
+  .catalogue h1 { font-size: 42px; }
+  .portionExample .photo { width: 110px; height: 110px; }
+  .foodColumns, .foodRows a { padding: 14px 6px; font-size: 14px; grid-template-columns: 42% 27% 31%; }
+  .foodRows small { display: block; }
+}

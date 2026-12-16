@@ -1,0 +1,507 @@
+[
+  {
+    "name": "Apple Pie",
+    "kcal": 237.0,
+    "grams": 125
+  },
+  {
+    "name": "Baby Back Ribs",
+    "kcal": 292.0,
+    "grams": 200
+  },
+  {
+    "name": "Baklava",
+    "kcal": 428.0,
+    "grams": 78
+  },
+  {
+    "name": "Beef Carpaccio",
+    "kcal": 160.0,
+    "grams": 110
+  },
+  {
+    "name": "Beef Tartare",
+    "kcal": 196.0,
+    "grams": 130
+  },
+  {
+    "name": "Beet Salad",
+    "kcal": 110.0,
+    "grams": 180
+  },
+  {
+    "name": "Beignets",
+    "kcal": 360.0,
+    "grams": 90
+  },
+  {
+    "name": "Bibimbap",
+    "kcal": 145.0,
+    "grams": 400
+  },
+  {
+    "name": "Bread Pudding",
+    "kcal": 212.0,
+    "grams": 150
+  },
+  {
+    "name": "Breakfast Burrito",
+    "kcal": 205.0,
+    "grams": 220
+  },
+  {
+    "name": "Bruschetta",
+    "kcal": 195.0,
+    "grams": 100
+  },
+  {
+    "name": "Caesar Salad",
+    "kcal": 184.0,
+    "grams": 200
+  },
+  {
+    "name": "Cannoli",
+    "kcal": 310.0,
+    "grams": 85
+  },
+  {
+    "name": "Caprese Salad",
+    "kcal": 140.0,
+    "grams": 170
+  },
+  {
+    "name": "Carrot Cake",
+    "kcal": 389.0,
+    "grams": 115
+  },
+  {
+    "name": "Ceviche",
+    "kcal": 85.0,
+    "grams": 180
+  },
+  {
+    "name": "Cheese Plate",
+    "kcal": 355.0,
+    "grams": 110
+  },
+  {
+    "name": "Cheesecake",
+    "kcal": 321.0,
+    "grams": 125
+  },
+  {
+    "name": "Chicken Curry",
+    "kcal": 148.0,
+    "grams": 280
+  },
+  {
+    "name": "Chicken Quesadilla",
+    "kcal": 268.0,
+    "grams": 210
+  },
+  {
+    "name": "Chicken Wings",
+    "kcal": 290.0,
+    "grams": 170
+  },
+  {
+    "name": "Chocolate Cake",
+    "kcal": 371.0,
+    "grams": 115
+  },
+  {
+    "name": "Chocolate Mousse",
+    "kcal": 245.0,
+    "grams": 110
+  },
+  {
+    "name": "Churros",
+    "kcal": 380.0,
+    "grams": 90
+  },
+  {
+    "name": "Clam Chowder",
+    "kcal": 95.0,
+    "grams": 250
+  },
+  {
+    "name": "Club Sandwich",
+    "kcal": 220.0,
+    "grams": 250
+  },
+  {
+    "name": "Crab Cakes",
+    "kcal": 215.0,
+    "grams": 130
+  },
+  {
+    "name": "Creme Brulee",
+    "kcal": 295.0,
+    "grams": 120
+  },
+  {
+    "name": "Croque Madame",
+    "kcal": 255.0,
+    "grams": 220
+  },
+  {
+    "name": "Cupcakes",
+    "kcal": 340.0,
+    "grams": 70
+  },
+  {
+    "name": "Deviled Eggs",
+    "kcal": 202.0,
+    "grams": 90
+  },
+  {
+    "name": "Donuts",
+    "kcal": 412.0,
+    "grams": 65
+  },
+  {
+    "name": "Dumplings",
+    "kcal": 185.0,
+    "grams": 180
+  },
+  {
+    "name": "Edamame",
+    "kcal": 121.0,
+    "grams": 130
+  },
+  {
+    "name": "Eggs Benedict",
+    "kcal": 235.0,
+    "grams": 240
+  },
+  {
+    "name": "Escargots",
+    "kcal": 175.0,
+    "grams": 110
+  },
+  {
+    "name": "Falafel",
+    "kcal": 333.0,
+    "grams": 120
+  },
+  {
+    "name": "Filet Mignon",
+    "kcal": 267.0,
+    "grams": 185
+  },
+  {
+    "name": "Fish and Chips",
+    "kcal": 230.0,
+    "grams": 300
+  },
+  {
+    "name": "Foie Gras",
+    "kcal": 462.0,
+    "grams": 65
+  },
+  {
+    "name": "French Fries",
+    "kcal": 312.0,
+    "grams": 150
+  },
+  {
+    "name": "French Onion Soup",
+    "kcal": 78.0,
+    "grams": 280
+  },
+  {
+    "name": "French Toast",
+    "kcal": 229.0,
+    "grams": 160
+  },
+  {
+    "name": "Fried Calamari",
+    "kcal": 245.0,
+    "grams": 150
+  },
+  {
+    "name": "Fried Rice",
+    "kcal": 168.0,
+    "grams": 260
+  },
+  {
+    "name": "Frozen Yogurt",
+    "kcal": 159.0,
+    "grams": 140
+  },
+  {
+    "name": "Garlic Bread",
+    "kcal": 350.0,
+    "grams": 80
+  },
+  {
+    "name": "Gnocchi",
+    "kcal": 165.0,
+    "grams": 240
+  },
+  {
+    "name": "Greek Salad",
+    "kcal": 108.0,
+    "grams": 210
+  },
+  {
+    "name": "Grilled Cheese Sandwich",
+    "kcal": 315.0,
+    "grams": 135
+  },
+  {
+    "name": "Grilled Salmon",
+    "kcal": 208.0,
+    "grams": 175
+  },
+  {
+    "name": "Guacamole",
+    "kcal": 157.0,
+    "grams": 100
+  },
+  {
+    "name": "Gyoza",
+    "kcal": 205.0,
+    "grams": 160
+  },
+  {
+    "name": "Hamburger",
+    "kcal": 254.0,
+    "grams": 210
+  },
+  {
+    "name": "Hot and Sour Soup",
+    "kcal": 48.0,
+    "grams": 260
+  },
+  {
+    "name": "Hot Dog",
+    "kcal": 270.0,
+    "grams": 120
+  },
+  {
+    "name": "Huevos Rancheros",
+    "kcal": 165.0,
+    "grams": 260
+  },
+  {
+    "name": "Hummus",
+    "kcal": 166.0,
+    "grams": 100
+  },
+  {
+    "name": "Ice Cream",
+    "kcal": 207.0,
+    "grams": 130
+  },
+  {
+    "name": "Lasagna",
+    "kcal": 155.0,
+    "grams": 280
+  },
+  {
+    "name": "Lobster Bisque",
+    "kcal": 115.0,
+    "grams": 250
+  },
+  {
+    "name": "Lobster Roll Sandwich",
+    "kcal": 210.0,
+    "grams": 180
+  },
+  {
+    "name": "Macaroni and Cheese",
+    "kcal": 195.0,
+    "grams": 240
+  },
+  {
+    "name": "Macarons",
+    "kcal": 410.0,
+    "grams": 54
+  },
+  {
+    "name": "Miso Soup",
+    "kcal": 35.0,
+    "grams": 240
+  },
+  {
+    "name": "Mussels",
+    "kcal": 120.0,
+    "grams": 220
+  },
+  {
+    "name": "Nachos",
+    "kcal": 285.0,
+    "grams": 220
+  },
+  {
+    "name": "Omelette",
+    "kcal": 154.0,
+    "grams": 160
+  },
+  {
+    "name": "Onion Rings",
+    "kcal": 332.0,
+    "grams": 120
+  },
+  {
+    "name": "Oysters",
+    "kcal": 81.0,
+    "grams": 120
+  },
+  {
+    "name": "Pad Thai",
+    "kcal": 175.0,
+    "grams": 320
+  },
+  {
+    "name": "Paella",
+    "kcal": 156.0,
+    "grams": 320
+  },
+  {
+    "name": "Pancakes",
+    "kcal": 227.0,
+    "grams": 160
+  },
+  {
+    "name": "Panna Cotta",
+    "kcal": 240.0,
+    "grams": 130
+  },
+  {
+    "name": "Peking Duck",
+    "kcal": 336.0,
+    "grams": 180
+  },
+  {
+    "name": "Pho",
+    "kcal": 72.0,
+    "grams": 500
+  },
+  {
+    "name": "Pizza",
+    "kcal": 266.0,
+    "grams": 215
+  },
+  {
+    "name": "Pork Chop",
+    "kcal": 231.0,
+    "grams": 175
+  },
+  {
+    "name": "Poutine",
+    "kcal": 215.0,
+    "grams": 280
+  },
+  {
+    "name": "Prime Rib",
+    "kcal": 302.0,
+    "grams": 225
+  },
+  {
+    "name": "Pulled Pork Sandwich",
+    "kcal": 235.0,
+    "grams": 220
+  },
+  {
+    "name": "Ramen",
+    "kcal": 95.0,
+    "grams": 500
+  },
+  {
+    "name": "Ravioli",
+    "kcal": 175.0,
+    "grams": 240
+  },
+  {
+    "name": "Red Velvet Cake",
+    "kcal": 375.0,
+    "grams": 115
+  },
+  {
+    "name": "Risotto",
+    "kcal": 145.0,
+    "grams": 260
+  },
+  {
+    "name": "Samosa",
+    "kcal": 262.0,
+    "grams": 110
+  },
+  {
+    "name": "Sashimi",
+    "kcal": 130.0,
+    "grams": 140
+  },
+  {
+    "name": "Scallops",
+    "kcal": 112.0,
+    "grams": 140
+  },
+  {
+    "name": "Seaweed Salad",
+    "kcal": 70.0,
+    "grams": 120
+  },
+  {
+    "name": "Shrimp and Grits",
+    "kcal": 140.0,
+    "grams": 300
+  },
+  {
+    "name": "Spaghetti Bolognese",
+    "kcal": 142.0,
+    "grams": 320
+  },
+  {
+    "name": "Spaghetti Carbonara",
+    "kcal": 195.0,
+    "grams": 300
+  },
+  {
+    "name": "Spring Rolls",
+    "kcal": 195.0,
+    "grams": 120
+  },
+  {
+    "name": "Steak",
+    "kcal": 271.0,
+    "grams": 210
+  },
+  {
+    "name": "Strawberry Shortcake",
+    "kcal": 245.0,
+    "grams": 150
+  },
+  {
+    "name": "Sushi",
+    "kcal": 145.0,
+    "grams": 200
+  },
+  {
+    "name": "Tacos",
+    "kcal": 226.0,
+    "grams": 180
+  },
+  {
+    "name": "Takoyaki",
+    "kcal": 175.0,
+    "grams": 160
+  },
+  {
+    "name": "Tiramisu",
+    "kcal": 283.0,
+    "grams": 125
+  },
+  {
+    "name": "Tuna Tartare",
+    "kcal": 145.0,
+    "grams": 130
+  },
+  {
+    "name": "Waffles",
+    "kcal": 291.0,
+    "grams": 150
+  }
+]

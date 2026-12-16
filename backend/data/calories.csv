@@ -1,0 +1,102 @@
+class_name,display_name,kcal_per_100g,typical_serving_g,serving_description,usda_fdc_id,source,verified
+apple_pie,Apple Pie,237,125,1 slice (1/8 of 9-inch pie),,USDA FoodData Central (closest match to be verified),false
+baby_back_ribs,Baby Back Ribs,292,200,1/2 rack cooked pork ribs,,USDA FoodData Central (closest match to be verified),false
+baklava,Baklava,428,78,2 small pieces,,USDA FoodData Central (closest match to be verified),false
+beef_carpaccio,Beef Carpaccio,160,110,1 appetizer plate,,USDA FoodData Central (closest match to be verified),false
+beef_tartare,Beef Tartare,196,130,1 standard portion,,USDA FoodData Central (closest match to be verified),false
+beet_salad,Beet Salad,110,180,1 side salad bowl,,USDA FoodData Central (closest match to be verified),false
+beignets,Beignets,360,90,3 medium squares,,USDA FoodData Central (closest match to be verified),false
+bibimbap,Bibimbap,145,400,1 full mixed rice bowl,,USDA FoodData Central (closest match to be verified),false
+bread_pudding,Bread Pudding,212,150,1 square serving,,USDA FoodData Central (closest match to be verified),false
+breakfast_burrito,Breakfast Burrito,205,220,1 regular wrapped burrito,,USDA FoodData Central (closest match to be verified),false
+bruschetta,Bruschetta,195,100,2 toasted slices with topping,,USDA FoodData Central (closest match to be verified),false
+caesar_salad,Caesar Salad,184,200,1 main bowl with dressing,,USDA FoodData Central (closest match to be verified),false
+cannoli,Cannoli,310,85,1 filled pastry shell,,USDA FoodData Central (closest match to be verified),false
+caprese_salad,Caprese Salad,140,170,1 starter plate,,USDA FoodData Central (closest match to be verified),false
+carrot_cake,Carrot Cake,389,115,1 frosted slice,,USDA FoodData Central (closest match to be verified),false
+ceviche,Ceviche,85,180,1 cup seafood ceviche,,USDA FoodData Central (closest match to be verified),false
+cheese_plate,Cheese Plate,355,110,Assorted cheeses serving,,USDA FoodData Central (closest match to be verified),false
+cheesecake,Cheesecake,321,125,1 restaurant slice,,USDA FoodData Central (closest match to be verified),false
+chicken_curry,Chicken Curry,148,280,1 bowl curry without extra rice,,USDA FoodData Central (closest match to be verified),false
+chicken_quesadilla,Chicken Quesadilla,268,210,1 folded tortilla (cut in wedges),,USDA FoodData Central (closest match to be verified),false
+chicken_wings,Chicken Wings,290,170,5-6 cooked wings,,USDA FoodData Central (closest match to be verified),false
+chocolate_cake,Chocolate Cake,371,115,1 frosted layer slice,,USDA FoodData Central (closest match to be verified),false
+chocolate_mousse,Chocolate Mousse,245,110,1 dessert ramekin,,USDA FoodData Central (closest match to be verified),false
+churros,Churros,380,90,3 medium cinnamon churros,,USDA FoodData Central (closest match to be verified),false
+clam_chowder,Clam Chowder,95,250,1 cup New England style,,USDA FoodData Central (closest match to be verified),false
+club_sandwich,Club Sandwich,220,250,1 triple-decker sandwich,,USDA FoodData Central (closest match to be verified),false
+crab_cakes,Crab Cakes,215,130,2 medium crab cakes,,USDA FoodData Central (closest match to be verified),false
+creme_brulee,Creme Brulee,295,120,1 custard ramekin,,USDA FoodData Central (closest match to be verified),false
+croque_madame,Croque Madame,255,220,1 grilled sandwich with egg,,USDA FoodData Central (closest match to be verified),false
+cup_cakes,Cupcakes,340,70,1 frosted standard cupcake,,USDA FoodData Central (closest match to be verified),false
+deviled_eggs,Deviled Eggs,202,90,3 egg halves,,USDA FoodData Central (closest match to be verified),false
+donuts,Donuts,412,65,1 glazed yeast donut,,USDA FoodData Central (closest match to be verified),false
+dumplings,Dumplings,185,180,6 steamed/pan-fried dumplings,,USDA FoodData Central (closest match to be verified),false
+edamame,Edamame,121,130,1 cup shelled/podded,,USDA FoodData Central (closest match to be verified),false
+eggs_benedict,Eggs Benedict,235,240,2 poached eggs on muffin with hollandaise,,USDA FoodData Central (closest match to be verified),false
+escargots,Escargots,175,110,6 snails in garlic butter,,USDA FoodData Central (closest match to be verified),false
+falafel,Falafel,333,120,4 medium balls,,USDA FoodData Central (closest match to be verified),false
+filet_mignon,Filet Mignon,267,185,1 6.5 oz cooked steak,,USDA FoodData Central (closest match to be verified),false
+fish_and_chips,Fish and Chips,230,300,1 fillet with fries,,USDA FoodData Central (closest match to be verified),false
+foie_gras,Foie Gras,462,65,1 appetizer sear slice,,USDA FoodData Central (closest match to be verified),false
+french_fries,French Fries,312,150,1 medium restaurant order,,USDA FoodData Central (closest match to be verified),false
+french_onion_soup,French Onion Soup,78,280,1 crock with bread and cheese,,USDA FoodData Central (closest match to be verified),false
+french_toast,French Toast,229,160,2 slices cooked,,USDA FoodData Central (closest match to be verified),false
+fried_calamari,Fried Calamari,245,150,1 appetizer basket,,USDA FoodData Central (closest match to be verified),false
+fried_rice,Fried Rice,168,260,1.5 cups cooked rice,,USDA FoodData Central (closest match to be verified),false
+frozen_yogurt,Frozen Yogurt,159,140,1 medium cup,,USDA FoodData Central (closest match to be verified),false
+garlic_bread,Garlic Bread,350,80,2 thick slices,,USDA FoodData Central (closest match to be verified),false
+gnocchi,Gnocchi,165,240,1 bowl with light sauce,,USDA FoodData Central (closest match to be verified),false
+greek_salad,Greek Salad,108,210,1 bowl with feta and olive oil,,USDA FoodData Central (closest match to be verified),false
+grilled_cheese_sandwich,Grilled Cheese Sandwich,315,135,1 sandwich (2 slices + cheese),,USDA FoodData Central (closest match to be verified),false
+grilled_salmon,Grilled Salmon,208,175,1 cooked fillet,,USDA FoodData Central (closest match to be verified),false
+guacamole,Guacamole,157,100,1/2 cup dip,,USDA FoodData Central (closest match to be verified),false
+gyoza,Gyoza,205,160,6 pan-fried gyoza,,USDA FoodData Central (closest match to be verified),false
+hamburger,Hamburger,254,210,1 single burger with bun,,USDA FoodData Central (closest match to be verified),false
+hot_and_sour_soup,Hot and Sour Soup,48,260,1 restaurant bowl,,USDA FoodData Central (closest match to be verified),false
+hot_dog,Hot Dog,270,120,1 frankfurter in bun,,USDA FoodData Central (closest match to be verified),false
+huevos_rancheros,Huevos Rancheros,165,260,2 eggs on tortillas with salsa,,USDA FoodData Central (closest match to be verified),false
+hummus,Hummus,166,100,1/2 cup chickpea spread,,USDA FoodData Central (closest match to be verified),false
+ice_cream,Ice Cream,207,130,2 scoops,,USDA FoodData Central (closest match to be verified),false
+lasagna,Lasagna,155,280,1 square meat lasagna piece,,USDA FoodData Central (closest match to be verified),false
+lobster_bisque,Lobster Bisque,115,250,1 cup creamy bisque,,USDA FoodData Central (closest match to be verified),false
+lobster_roll_sandwich,Lobster Roll Sandwich,210,180,1 filled roll,,USDA FoodData Central (closest match to be verified),false
+macaroni_and_cheese,Macaroni and Cheese,195,240,1 cup baked/stovetop,,USDA FoodData Central (closest match to be verified),false
+macarons,Macarons,410,54,3 almond macarons,,USDA FoodData Central (closest match to be verified),false
+miso_soup,Miso Soup,35,240,1 small bowl,,USDA FoodData Central (closest match to be verified),false
+mussels,Mussels,120,220,1 bowl steamed mussels (edible meat + broth),,USDA FoodData Central (closest match to be verified),false
+nachos,Nachos,285,220,1 loaded shareable plate portion,,USDA FoodData Central (closest match to be verified),false
+omelette,Omelette,154,160,2-3 egg omelette,,USDA FoodData Central (closest match to be verified),false
+onion_rings,Onion Rings,332,120,1 side order,,USDA FoodData Central (closest match to be verified),false
+oysters,Oysters,81,120,6 raw shucked oysters,,USDA FoodData Central (closest match to be verified),false
+pad_thai,Pad Thai,175,320,1 plate stir-fried noodles,,USDA FoodData Central (closest match to be verified),false
+paella,Paella,156,320,1 main plate seafood/rice,,USDA FoodData Central (closest match to be verified),false
+pancakes,Pancakes,227,160,2 medium pancakes,,USDA FoodData Central (closest match to be verified),false
+panna_cotta,Panna Cotta,240,130,1 molded cream dessert,,USDA FoodData Central (closest match to be verified),false
+peking_duck,Peking Duck,336,180,1 portion roasted duck,,USDA FoodData Central (closest match to be verified),false
+pho,Pho,72,500,1 large noodle soup bowl,,USDA FoodData Central (closest match to be verified),false
+pizza,Pizza,266,215,2 medium slices,,USDA FoodData Central (closest match to be verified),false
+pork_chop,Pork Chop,231,175,1 pan-seared chop,,USDA FoodData Central (closest match to be verified),false
+poutine,Poutine,215,280,1 bowl fries with curds and gravy,,USDA FoodData Central (closest match to be verified),false
+prime_rib,Prime Rib,302,225,1 medium roast slice,,USDA FoodData Central (closest match to be verified),false
+pulled_pork_sandwich,Pulled Pork Sandwich,235,220,1 bun with BBQ pork,,USDA FoodData Central (closest match to be verified),false
+ramen,Ramen,95,500,1 large ramen bowl,,USDA FoodData Central (closest match to be verified),false
+ravioli,Ravioli,175,240,1 bowl stuffed pasta with sauce,,USDA FoodData Central (closest match to be verified),false
+red_velvet_cake,Red Velvet Cake,375,115,1 frosted cake slice,,USDA FoodData Central (closest match to be verified),false
+risotto,Risotto,145,260,1 main bowl creamy rice,,USDA FoodData Central (closest match to be verified),false
+samosa,Samosa,262,110,2 medium fried samosas,,USDA FoodData Central (closest match to be verified),false
+sashimi,Sashimi,130,140,8-10 slices raw fish,,USDA FoodData Central (closest match to be verified),false
+scallops,Scallops,112,140,4-5 seared sea scallops,,USDA FoodData Central (closest match to be verified),false
+seaweed_salad,Seaweed Salad,70,120,1 small sesame wakame bowl,,USDA FoodData Central (closest match to be verified),false
+shrimp_and_grits,Shrimp and Grits,140,300,1 main bowl,,USDA FoodData Central (closest match to be verified),false
+spaghetti_bolognese,Spaghetti Bolognese,142,320,1 plate pasta with meat sauce,,USDA FoodData Central (closest match to be verified),false
+spaghetti_carbonara,Spaghetti Carbonara,195,300,1 plate creamy bacon pasta,,USDA FoodData Central (closest match to be verified),false
+spring_rolls,Spring Rolls,195,120,2 crispy spring rolls,,USDA FoodData Central (closest match to be verified),false
+steak,Steak,271,210,1 7.5 oz grilled beef steak,,USDA FoodData Central (closest match to be verified),false
+strawberry_shortcake,Strawberry Shortcake,245,150,1 dessert serving,,USDA FoodData Central (closest match to be verified),false
+sushi,Sushi,145,200,8 maki/nigiri pieces,,USDA FoodData Central (closest match to be verified),false
+tacos,Tacos,226,180,2 filled tacos,,USDA FoodData Central (closest match to be verified),false
+takoyaki,Takoyaki,175,160,6 octopus balls with sauce,,USDA FoodData Central (closest match to be verified),false
+tiramisu,Tiramisu,283,125,1 square coffee dessert,,USDA FoodData Central (closest match to be verified),false
+tuna_tartare,Tuna Tartare,145,130,1 appetizer stack,,USDA FoodData Central (closest match to be verified),false
+waffles,Waffles,291,150,2 waffle squares,,USDA FoodData Central (closest match to be verified),false

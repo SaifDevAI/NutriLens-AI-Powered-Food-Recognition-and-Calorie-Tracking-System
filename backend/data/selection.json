@@ -1,0 +1,10 @@
+{
+  "winning_family": "effnet_label_smooth",
+  "winning_seed": 43,
+  "run_dir": "/kaggle/working/results_v2/runs/effnet_ls_seed43",
+  "best_ckpt_path": "/kaggle/working/results_v2/runs/effnet_ls_seed43/best_model.pt",
+  "fitted_temperature": 0.843874,
+  "mean_family_val_top1": 0.745787,
+  "derived_low_confidence_threshold": 0.5,
+  "threshold_selection_rule": "Lowest threshold achieving >= 85% validation selective accuracy"
+}

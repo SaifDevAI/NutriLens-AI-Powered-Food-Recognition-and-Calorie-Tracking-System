@@ -1,0 +1,30 @@
+# Private workspace materials
+/local/
+/AGENTS.md
+/skills.md
+*.zip
+.env
+.env.*
+!.env.example
+admin-login.txt
+*.pem
+*.key
+*.log
+
+# Local model weights and saved evaluation inputs
+*.pt
+*.pth
+*.npz
+/backend/data/raw/
+
+# Generated files
+node_modules/
+.next/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
