@@ -2,9 +2,19 @@
 
 Identify a dish from a photo, adjust the serving weight and track daily calories. NutriLens runs locally using Next.js, FastAPI, MongoDB and PyTorch.
 
-![NutriLens homepage with the food scanner preview](docs/homepage.png)
+[Run locally](#run-locally) · [Screenshots](#screenshots) · [Model results](#model-results) · [Project report (PDF)](docs/NutriLens-Report.pdf) · [Project report (Word)](docs/NutriLens-Report.docx)
 
-[Download the NutriLens Word guide](docs/NutriLens-Guide.docx) for a file-by-file walkthrough, model evaluation examples and a JWT demonstration in FastAPI Swagger UI (pages 10–12).
+![NutriLens homepage showing a 175 g serving of grilled salmon](docs/homepage.png)
+
+## Group members
+
+**Web Engineering & AI (AI 236L)** · Air University, Islamabad
+
+| Name | Roll number |
+| --- | --- |
+| Umer Ahmed | 241460 |
+| Muhammad Saif ur Rehman | 249545 |
+| Areeba Naz | 241470 |
 
 ## How it works
 
@@ -12,7 +22,56 @@ Identify a dish from a photo, adjust the serving weight and track daily calories
 - Log meals, edit your calorie goal and compare daily totals across the past week.
 - Explore per-class results, the confusion matrix and ROC curves. Administrators can manage accounts, review scan history and rerun evaluation.
 
-EfficientNet-B0 achieved **79.61% top-1 accuracy** on 25,250 saved Food-101 test predictions. The model identifies the dish. The app estimates calories using the entered weight and an unverified reference table. Photos are processed locally and discarded.
+The model identifies the dish. The app estimates calories using the entered weight and an unverified reference table. Photos are processed locally and discarded.
+
+## Screenshots
+
+The dashboard below shows a test account with three meals. The total is **868 kcal** against a daily goal of 2,000 kcal.
+
+![Daily calorie goal, weekly progress, meal list and food scanner](docs/screenshots/dashboard.png)
+
+| Search the food library | Review the scanner's top three matches |
+| :---: | :---: |
+| <img src="docs/screenshots/food-library.png" alt="Mobile search results for chicken" width="280"> | <img src="docs/screenshots/scanner.png" alt="Grilled salmon prediction and editable portion" width="320"> |
+
+<details>
+<summary>View login, diary, admin and API screenshots</summary>
+
+#### Account login
+
+![Email and password form](docs/screenshots/login.png)
+
+#### Meal diary
+
+![Editing a 175 g salmon serving in the diary](docs/screenshots/diary.png)
+
+#### Admin prediction log
+
+![Administrator view of a test account's sample scan](docs/screenshots/prediction-log.png)
+
+#### FastAPI database health check
+
+![Swagger UI returning HTTP 200 with MongoDB connected](docs/screenshots/swagger-health.png)
+
+</details>
+
+## Model results
+
+EfficientNet-B0 correctly classified **20,101 of 25,250** held-out Food-101 images. These results come from saved model scores. They measure food recognition only. Calorie estimates have not been independently verified.
+
+| Top-1 accuracy | Macro precision | Macro recall | Macro F1 |
+| ---: | ---: | ---: | ---: |
+| 79.61% | 79.73% | 79.61% | 79.54% |
+
+![Food-101 test results and model version](docs/screenshots/test-results.png)
+
+![Classification scores and the one-vs-rest ROC curve for steak](docs/screenshots/scores-and-roc.png)
+
+The model correctly identified 129 of 250 steak images. Its most common error for this class was predicting filet mignon, which happened 38 times.
+
+![Confusion matrix with the steak row selected and its most frequent errors](docs/screenshots/confusion-matrix.png)
+
+See [pages 9–10 of the report](docs/NutriLens-Report.pdf#page=9) for the evaluation method and error analysis. The [Word study guide](docs/NutriLens-Guide.docx) includes a file-by-file walkthrough and a JWT demonstration in FastAPI Swagger UI.
 
 ## Run locally
 
@@ -77,6 +136,6 @@ Manual tracking works without the original training project. Two optional featur
 | `backend/api/` | Authentication, diary, admin and evaluation routes |
 | `backend/ml/` | Data preparation, inference and evaluation |
 | `backend/data/`, `backend/models/` | Food metadata and local checkpoint instructions |
-| `docs/` | [Testing checklist](docs/TESTING.md) and screenshot |
+| `docs/` | Project report, study guide, [testing checklist](docs/TESTING.md) and [screenshots](docs/screenshots/) |
 
 The API entry point is `backend/main.py`. MongoDB connections are configured in `backend/database.py`. Copy the environment template only on first setup. Keep credentials and local artifacts out of Git.
