@@ -4,6 +4,8 @@ Identify a dish from a photo, adjust the serving weight and track daily calories
 
 ![NutriLens homepage with the food scanner preview](docs/homepage.png)
 
+[Download the NutriLens Word guide](docs/NutriLens-Guide.docx) for a file-by-file walkthrough, model evaluation examples and a JWT demonstration in FastAPI Swagger UI (pages 10–12).
+
 ## How it works
 
 - Search 101 foods or scan a single dish. Review the top three matches and confirm your portion in grams.
@@ -14,7 +16,48 @@ EfficientNet-B0 achieved **79.61% top-1 accuracy** on 25,250 saved Food-101 test
 
 ## Run locally
 
-Follow the [Windows setup guide](backend/README.md) to install dependencies, connect MongoDB and create the first admin. Start the API on port 8000 and the [web app](http://127.0.0.1:3041) on port 3041. This configuration is intended for local use.
+Run these commands in Windows PowerShell from the project root, where you see `backend` and `frontend`. If you have already set up NutriLens, skip to [Start the app](#start-the-app).
+
+### First-time setup
+
+Install Python 3.12, Node.js 24 and MongoDB Community Server with the MongoDB Windows service. Starting a stopped service may require an administrator PowerShell window.
+
+```powershell
+python -m venv backend/.venv
+./backend/.venv/Scripts/python.exe -m pip install -r backend/requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+if (!(Test-Path backend/.env)) { Copy-Item backend/.env.example backend/.env }
+./backend/start-mongo.ps1
+./backend/.venv/Scripts/python.exe backend/setup_admin.py
+npm.cmd --prefix frontend ci
+npm.cmd --prefix frontend run build
+```
+
+The admin setup script generates the JWT secret and saves the first admin login in `%LOCALAPPDATA%\NutriLens\admin-login.txt`. Store those credentials securely and delete the text file. See the [backend guide](backend/README.md) for details.
+
+### Start the app
+
+Open two PowerShell terminals in the project root. Keep both running.
+
+**Terminal 1 — MongoDB and FastAPI**
+
+```powershell
+./backend/start-mongo.ps1
+./backend/.venv/Scripts/python.exe -m uvicorn main:app --app-dir backend --host 127.0.0.1 --port 8000
+```
+
+Wait for [the database health check](http://127.0.0.1:8000/health/database) to show `connected`.
+
+**Terminal 2 — Next.js**
+
+```powershell
+npm.cmd --prefix frontend start -- --hostname 127.0.0.1 --port 3041
+```
+
+Open [NutriLens](http://127.0.0.1:3041). Press Ctrl+C in each terminal to stop the web app and API. MongoDB stays running as a Windows service.
+
+After editing frontend files, run `npm.cmd --prefix frontend run build` before restarting Next.js. For live updates during development, use `npm.cmd --prefix frontend run dev -- --hostname 127.0.0.1 --port 3041` instead of the start command.
+
+### Optional model files
 
 Manual tracking works without the original training project. Two optional features need files supplied separately.
 

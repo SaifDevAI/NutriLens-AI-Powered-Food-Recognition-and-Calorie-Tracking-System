@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useContext, useEffect, useState } from "react";
-import Link from "next/link";
+import NavLink from "./NavLink";
 import { usePathname, useRouter } from "next/navigation";
 
 const Session = createContext(null);
@@ -106,12 +106,12 @@ export function AccountLinks() {
   return (
     <div className="accountLinks">
       {user ? <>
-        {user.role === "admin" && <Link href="/admin">Admin</Link>}
+        {user.role === "admin" && <NavLink href="/admin">Admin</NavLink>}
         <button onClick={logout}>Log out</button>
-        <Link className="pill dark" href="/dashboard">Dashboard</Link>
+        <NavLink className="pill dark" href="/dashboard">Dashboard</NavLink>
       </> : <>
-        <Link href="/login">Log in</Link>
-        <Link className="pill dark" href="/register">Sign up</Link>
+        <NavLink href="/login">Log in</NavLink>
+        <NavLink className="pill dark" href="/register">Sign up</NavLink>
       </>}
     </div>
   );
